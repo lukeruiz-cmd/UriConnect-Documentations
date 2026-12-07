@@ -1,0 +1,98 @@
+{
+    "application": "UriConnect",
+    "version": "1.0.0-experimental",
+    "dataset_records": 6784,
+    "clinical_validation": false,
+    "intended_use": "Research prototype only",
+    "models": {
+        "Proteinuria_Status": {
+            "algorithm": "SVM (Balanced) (Tuned)",
+            "filename": "proteinuria_svm.joblib",
+            "features": [
+                "age_years",
+                "sex",
+                "color",
+                "transparency",
+                "epithelial_cells",
+                "mucus_threads",
+                "specific_gravity",
+                "sugar",
+                "ph",
+                "bacteria",
+                "amorphous_subs",
+                "wbc_hpf_mean",
+                "wbc_hpf_range",
+                "wbc_hpf_tntc",
+                "wbc_hpf_qualifier",
+                "rbc_hpf_mean",
+                "rbc_hpf_range",
+                "rbc_hpf_tntc",
+                "rbc_hpf_qualifier"
+            ],
+            "classes": {
+                "0": "Predicted Negative",
+                "1": "Predicted Positive"
+            }
+        },
+        "Hematuria_Status": {
+            "algorithm": "XGBoost (Tuned)",
+            "filename": "hematuria_xgboost.joblib",
+            "features": [
+                "age_years",
+                "sex",
+                "color",
+                "transparency",
+                "epithelial_cells",
+                "mucus_threads",
+                "specific_gravity",
+                "albumin",
+                "sugar",
+                "ph",
+                "bacteria",
+                "amorphous_subs",
+                "wbc_hpf_mean",
+                "wbc_hpf_range",
+                "wbc_hpf_tntc",
+                "wbc_hpf_qualifier"
+            ],
+            "classes": {
+                "0": "Predicted Negative",
+                "1": "Predicted Positive"
+            }
+        },
+        "Crystalluria_Status": {
+            "algorithm": "Logistic Regression (Balanced) (Original)",
+            "filename": "crystalluria_lr.joblib",
+            "features": [
+                "age_years",
+                "sex",
+                "color",
+                "transparency",
+                "epithelial_cells",
+                "mucus_threads",
+                "specific_gravity",
+                "albumin",
+                "sugar",
+                "ph",
+                "bacteria",
+                "wbc_hpf_mean",
+                "wbc_hpf_range",
+                "wbc_hpf_tntc",
+                "wbc_hpf_qualifier",
+                "rbc_hpf_mean",
+                "rbc_hpf_range",
+                "rbc_hpf_tntc",
+                "rbc_hpf_qualifier"
+            ],
+            "classes": {
+                "0": "Predicted Negative",
+                "1": "Predicted Positive"
+            }
+        }
+    },
+    "unavailable_predictions": [
+        "UTI_Status",
+        "Kidney_Disease_Status",
+        "Diabetes_Status"
+    ]
+}
